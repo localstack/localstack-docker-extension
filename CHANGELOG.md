@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project uses calendar versioning (`<year>.<month>.<patch>`).
 
+## [2026.12.0] — 2026-12-02
+
+### Changed
+
+- Security update — clears CVE-2026-107493, CVE-2026-107494, CVE-2026-120666, CVE-2026-121482, CVE-2026-124709, CVE-2026-140044, CVE-2026-84785, CVE-2026-84786
+
 ## [2026.11.3] — 2026-11-19
 
 ### Changed
