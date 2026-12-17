@@ -1,5 +1,5 @@
 IMAGE?=localstack/localstack-docker-desktop
-TAG?=2026.12.2
+TAG?=2026.12.3
 
 BUILDER=buildx-multi-arch
 
